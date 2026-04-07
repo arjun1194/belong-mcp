@@ -1,0 +1,19 @@
+{
+  "name": "belong-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for the Belong Resident Application",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["mcp", "belong", "resident", "smart-home"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "axios": "^1.14.0",
+    "dotenv": "^17.4.1"
+  }
+}
