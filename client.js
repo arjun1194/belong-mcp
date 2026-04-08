@@ -75,8 +75,7 @@ class BelongClient {
       }, {
         headers: {
           'Content-Type': 'application/json',
-          'User-Agent': 'okhttp/5.1.0',
-          'Authorization': `Bearer ${this.env.ACCESS_TOKEN}`
+          'User-Agent': 'okhttp/5.1.0'
         }
       });
       const data = response.data?.data;
@@ -86,7 +85,6 @@ class BelongClient {
       this.saveEnv();
       return this.env.ACCESS_TOKEN;
     } catch (error) {
-      // If refresh itself fails with 401/403, tokens are fully expired
       if ([401, 403].includes(error.response?.status)) {
         this.env.ACCESS_TOKEN = '';
         this.env.REFRESH_TOKEN = '';
